@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Fabric Rolls placeholder</title>
+  <desc id="desc">Illustrated placeholder showing stacked rolls of fabric.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f2ede2"/><stop offset="100%" stop-color="#d7efe3"/></linearGradient></defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect x="36" y="36" width="728" height="728" rx="34" fill="#0b1d36" fill-opacity=".05"/>
+  <text x="74" y="120" fill="#0f6b4a" font-size="28" font-family="Inter, Arial, sans-serif" letter-spacing="4">FABRIC</text>
+  <text x="74" y="176" fill="#0b1d36" font-size="58" font-family="Georgia, serif">Fabric Rolls</text>
+  <circle cx="210" cy="360" r="92" fill="#c45a3b"/><circle cx="400" cy="360" r="92" fill="#0f6b4a"/><circle cx="590" cy="360" r="92" fill="#c9a24a"/>
+  <circle cx="210" cy="360" r="34" fill="#f6f7f9"/><circle cx="400" cy="360" r="34" fill="#f6f7f9"/><circle cx="590" cy="360" r="34" fill="#f6f7f9"/>
+  <rect x="126" y="486" width="548" height="104" rx="26" fill="#0b1d36" fill-opacity=".1"/>
+  <path d="M126 550h548" stroke="#0b1d36" stroke-opacity=".25" stroke-width="8"/><path d="M126 516h548" stroke="#0b1d36" stroke-opacity=".18" stroke-width="8"/>
+  <text x="74" y="718" fill="#38506d" font-size="24" font-family="Inter, Arial, sans-serif">Fabric collection placeholder</text>
+</svg>

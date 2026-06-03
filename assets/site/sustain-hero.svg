@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Sustainability hero textile placeholder</title>
+  <desc id="desc">Sustainability page hero placeholder for Suresh Kale Clothing Manufacturing.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f6b4a"/>
+      <stop offset="100%" stop-color="#0b1d36"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="44" y="44" width="1512" height="812" rx="42" fill="#ffffff" fill-opacity=".06"/>
+  <circle cx="1164" cy="260" r="96" fill="#f7cf7c"/>
+  <path d="M1134 382c70-154 184-102 206 0-50 44-154 52-206 0Z" fill="#dff3ea"/>
+  <path d="M1054 488c92-126 244-84 278 18-68 62-204 76-278-18Z" fill="#b7ebcb"/>
+  <path d="M964 598c120-138 336-114 394 20-90 80-286 106-394-20Z" fill="#7bd7a8"/>
+  <text x="108" y="132" fill="#d8e9e2" font-size="28" font-family="Inter, Arial, sans-serif" letter-spacing="6">SURESH KALE</text>
+  <text x="108" y="254" fill="#ffffff" font-size="88" font-family="Georgia, serif">Clothing</text>
+  <text x="108" y="346" fill="#ffffff" font-size="88" font-family="Georgia, serif">Manufacturing</text>
+  <text x="112" y="416" fill="#f7cf7c" font-size="44" font-family="Inter, Arial, sans-serif">कापड उद्योग</text>
+  <text x="108" y="514" fill="#d8e9e2" font-size="30" font-family="Inter, Arial, sans-serif">Cleaner dyeing, circular production, and responsible textile growth.</text>
+  <text x="108" y="772" fill="#d8e9e2" font-size="26" font-family="Inter, Arial, sans-serif" letter-spacing="4">SUSTAINABILITY • ESG • LOW-IMPACT PRODUCTION</text>
+</svg>

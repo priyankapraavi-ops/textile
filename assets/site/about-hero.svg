@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">About hero textile placeholder</title>
+  <desc id="desc">About page hero placeholder for Suresh Kale Clothing Manufacturing.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#112744"/>
+      <stop offset="100%" stop-color="#415970"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="54" y="54" width="1492" height="792" rx="42" fill="#ffffff" fill-opacity=".06"/>
+  <rect x="950" y="180" width="470" height="500" rx="34" fill="#f6f7f9" fill-opacity=".09"/>
+  <rect x="992" y="230" width="164" height="350" rx="24" fill="#dff3ea"/>
+  <rect x="1180" y="230" width="188" height="350" rx="24" fill="#d9e1ea"/>
+  <path d="M992 624h376" stroke="#f7cf7c" stroke-width="18" stroke-linecap="round"/>
+  <text x="108" y="132" fill="#d9e1ea" font-size="28" font-family="Inter, Arial, sans-serif" letter-spacing="6">SURESH KALE</text>
+  <text x="108" y="254" fill="#ffffff" font-size="88" font-family="Georgia, serif">Clothing</text>
+  <text x="108" y="346" fill="#ffffff" font-size="88" font-family="Georgia, serif">Manufacturing</text>
+  <text x="112" y="416" fill="#f7cf7c" font-size="44" font-family="Inter, Arial, sans-serif">कापड उद्योग</text>
+  <text x="108" y="514" fill="#d9e1ea" font-size="30" font-family="Inter, Arial, sans-serif">Built on craftsmanship, machinery, and dependable manufacturing.</text>
+  <text x="108" y="772" fill="#d9e1ea" font-size="26" font-family="Inter, Arial, sans-serif" letter-spacing="4">ABOUT • FACTORY STORY • TEXTILE HERITAGE</text>
+</svg>

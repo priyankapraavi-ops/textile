@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Medical textiles placeholder</title>
+  <desc id="desc">Branded medical textiles placeholder for Suresh Kale Clothing Manufacturing.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e9f5f4"/><stop offset="100%" stop-color="#dcebf7"/></linearGradient></defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect x="36" y="36" width="728" height="728" rx="34" fill="#0b1d36" fill-opacity=".05"/>
+  <text x="74" y="112" fill="#0f6b4a" font-size="26" font-family="Inter, Arial, sans-serif" letter-spacing="5">SURESH KALE</text>
+  <text x="74" y="168" fill="#0b1d36" font-size="54" font-family="Georgia, serif">Clothing Manufacturing</text>
+  <text x="74" y="214" fill="#c45a3b" font-size="34" font-family="Inter, Arial, sans-serif">कापड उद्योग</text>
+  <text x="74" y="278" fill="#38506d" font-size="30" font-family="Inter, Arial, sans-serif">Medical Textiles</text>
+  <rect x="198" y="320" width="404" height="240" rx="34" fill="#ffffff"/>
+  <path d="M400 366v148M326 440h148" stroke="#0f6b4a" stroke-width="26" stroke-linecap="round"/>
+  <rect x="254" y="592" width="292" height="56" rx="18" fill="#c9a24a"/>
+</svg>

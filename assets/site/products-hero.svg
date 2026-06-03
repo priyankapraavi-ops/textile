@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Products hero textile placeholder</title>
+  <desc id="desc">Products page hero placeholder for Suresh Kale Clothing Manufacturing.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1d36"/>
+      <stop offset="100%" stop-color="#c45a3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="44" y="44" width="1512" height="812" rx="42" fill="#ffffff" fill-opacity=".06"/>
+  <circle cx="1110" cy="300" r="112" fill="#dff3ea"/>
+  <circle cx="1268" cy="300" r="112" fill="#f4ebe5"/>
+  <circle cx="1426" cy="300" r="112" fill="#f7cf7c"/>
+  <circle cx="1110" cy="300" r="42" fill="#ffffff"/>
+  <circle cx="1268" cy="300" r="42" fill="#ffffff"/>
+  <circle cx="1426" cy="300" r="42" fill="#ffffff"/>
+  <rect x="996" y="470" width="520" height="118" rx="28" fill="#ffffff" fill-opacity=".16"/>
+  <path d="M996 520h520M996 556h520" stroke="#ffffff" stroke-opacity=".28" stroke-width="8"/>
+  <text x="108" y="132" fill="#f5d6ca" font-size="28" font-family="Inter, Arial, sans-serif" letter-spacing="6">SURESH KALE</text>
+  <text x="108" y="254" fill="#ffffff" font-size="88" font-family="Georgia, serif">Clothing</text>
+  <text x="108" y="346" fill="#ffffff" font-size="88" font-family="Georgia, serif">Manufacturing</text>
+  <text x="112" y="416" fill="#f7cf7c" font-size="44" font-family="Inter, Arial, sans-serif">कापड उद्योग</text>
+  <text x="108" y="514" fill="#f5d6ca" font-size="30" font-family="Inter, Arial, sans-serif">Yarn, fabrics, apparel, technical textiles, and eco-friendly blends.</text>
+  <text x="108" y="772" fill="#f5d6ca" font-size="26" font-family="Inter, Arial, sans-serif" letter-spacing="4">PRODUCTS • CATALOG • READY FOR SAMPLING</text>
+</svg>

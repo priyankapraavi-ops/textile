@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Garment Rack placeholder</title>
+  <desc id="desc">Illustrated placeholder showing finished garments on a rack.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f4ebe5"/><stop offset="100%" stop-color="#f8f4ef"/></linearGradient></defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect x="36" y="36" width="728" height="728" rx="34" fill="#ffffff" fill-opacity=".25"/>
+  <text x="74" y="120" fill="#c45a3b" font-size="28" font-family="Inter, Arial, sans-serif" letter-spacing="4">PRODUCTS</text>
+  <text x="74" y="176" fill="#0b1d36" font-size="58" font-family="Georgia, serif">Garment Rack</text>
+  <path d="M136 280h528" stroke="#7d5a4c" stroke-width="18" stroke-linecap="round"/><path d="M164 280v254M636 280v254" stroke="#7d5a4c" stroke-width="12"/>
+  <path d="M238 330c18 0 32 14 32 32v178h-84V362c0-18 14-32 32-32h20Z" fill="#d9c7b4"/><path d="M388 330c18 0 32 14 32 32v178h-84V362c0-18 14-32 32-32h20Z" fill="#efe4d6"/><path d="M538 330c18 0 32 14 32 32v178h-84V362c0-18 14-32 32-32h20Z" fill="#c45a3b"/>
+  <path d="M228 318l-24 18M378 318l-24 18M528 318l-24 18" stroke="#7d5a4c" stroke-width="7" stroke-linecap="round"/>
+  <text x="74" y="718" fill="#5b6477" font-size="24" font-family="Inter, Arial, sans-serif">Finished garment placeholder</text>
+</svg>

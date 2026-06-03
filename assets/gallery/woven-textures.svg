@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Woven Textures placeholder</title>
+  <desc id="desc">Illustrated placeholder showing woven textile textures.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f6f7f9"/><stop offset="100%" stop-color="#e7efe9"/></linearGradient></defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect x="36" y="36" width="728" height="728" rx="34" fill="#0f6b4a" fill-opacity=".06"/>
+  <text x="74" y="120" fill="#0f6b4a" font-size="28" font-family="Inter, Arial, sans-serif" letter-spacing="4">FABRIC</text>
+  <text x="74" y="176" fill="#0b1d36" font-size="58" font-family="Georgia, serif">Woven Textures</text>
+  <rect x="124" y="278" width="164" height="164" rx="24" fill="#0b1d36"/><rect x="318" y="278" width="164" height="164" rx="24" fill="#c9a24a"/><rect x="512" y="278" width="164" height="164" rx="24" fill="#0f6b4a"/>
+  <path d="M124 360h164M206 278v164" stroke="#ffffff" stroke-opacity=".3" stroke-width="10"/><path d="M318 360h164M400 278v164" stroke="#ffffff" stroke-opacity=".3" stroke-width="10"/><path d="M512 360h164M594 278v164" stroke="#ffffff" stroke-opacity=".3" stroke-width="10"/>
+  <rect x="124" y="482" width="552" height="92" rx="22" fill="#0b1d36" fill-opacity=".08"/>
+  <text x="74" y="718" fill="#38506d" font-size="24" font-family="Inter, Arial, sans-serif">Woven fabric placeholder</text>
+</svg>

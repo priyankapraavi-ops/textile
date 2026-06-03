@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Organic cotton placeholder</title>
+  <desc id="desc">Branded organic cotton placeholder for Suresh Kale Clothing Manufacturing.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f4efe3"/><stop offset="100%" stop-color="#d8efe1"/></linearGradient></defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect x="36" y="36" width="728" height="728" rx="34" fill="#ffffff" fill-opacity=".22"/>
+  <text x="74" y="112" fill="#0f6b4a" font-size="26" font-family="Inter, Arial, sans-serif" letter-spacing="5">SURESH KALE</text>
+  <text x="74" y="168" fill="#0b1d36" font-size="54" font-family="Georgia, serif">Clothing Manufacturing</text>
+  <text x="74" y="214" fill="#c45a3b" font-size="34" font-family="Inter, Arial, sans-serif">कापड उद्योग</text>
+  <text x="74" y="278" fill="#38506d" font-size="30" font-family="Inter, Arial, sans-serif">Organic Cotton</text>
+  <circle cx="256" cy="428" r="86" fill="#ffffff"/><circle cx="352" cy="392" r="74" fill="#ffffff"/><circle cx="450" cy="430" r="80" fill="#ffffff"/><circle cx="544" cy="392" r="72" fill="#ffffff"/>
+  <path d="M400 520v98" stroke="#0f6b4a" stroke-width="14" stroke-linecap="round"/><path d="M400 548c-40-16-70 6-84 28M400 564c42-18 76 4 92 30" stroke="#0f6b4a" stroke-width="12" stroke-linecap="round" fill="none"/>
+</svg>
